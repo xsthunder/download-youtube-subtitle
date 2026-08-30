@@ -1,3 +1,5 @@
+
+
 Updates:
 -----------------
 3.0.0 fix download error and it finally supports download entire playlist! see [Download the caption of entire playlist](#download-the-caption-of-entire-playlist)
@@ -150,7 +152,7 @@ SYNOPSIS
 DESCRIPTION
     Examples:
     dl-youtube-cc -h # to see this helpful infomation
-    dl-youtube-cc wgNiGj1nGYE --translation 'ru' # use russian translation, see ./lang_code for full list
+    dl-youtube-cc wgNiGj1nGYE --translation 'ru' # use russian translation, see ./lang_code.json for full list
     dl-youtube-cc wgNiGj1nGYE --caption_num=1 --translation 'ru' # choose the caption num for original transcript and use russian translation,
     dl-youtube-cc wgNiGj1nGYE --caption_num=1 --caption_num_second=2 # manually choose the original and translation transcript from available caption list
     dl-youtube-cc wgNiGj1nGYE --translation False # without translation
